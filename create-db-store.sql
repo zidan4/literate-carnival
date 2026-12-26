@@ -1,4 +1,3 @@
-
 DROP DATABASE IF EXISTS `store`;
 CREATE DATABASE `store`;
 USE `store`;
@@ -20,7 +19,6 @@ INSERT INTO `products` VALUES (7,'Sweet Pea Sprouts',98,3.29);
 INSERT INTO `products` VALUES (8,'Island Oasis - Raspberry',26,0.74);
 INSERT INTO `products` VALUES (9,'Longan',67,2.26);
 INSERT INTO `products` VALUES (10,'Broom - Push',6,1.09);
-
 
 CREATE TABLE `shippers` (
   `shipper_id` smallint(6) NOT NULL AUTO_INCREMENT,
@@ -67,7 +65,6 @@ INSERT INTO `order_statuses` VALUES (1,'Processed');
 INSERT INTO `order_statuses` VALUES (2,'Shipped');
 INSERT INTO `order_statuses` VALUES (3,'Delivered');
 
-
 CREATE TABLE `orders` (
   `order_id` int(11) NOT NULL AUTO_INCREMENT,
   `customer_id` int(11) NOT NULL,
@@ -94,7 +91,6 @@ INSERT INTO `orders` VALUES (7,2,'2018-09-22',2,NULL,'2018-09-23',4);
 INSERT INTO `orders` VALUES (8,5,'2018-06-08',1,'Mauris enim leo, rhoncus sed, vestibulum sit amet, cursus id, turpis.',NULL,NULL);
 INSERT INTO `orders` VALUES (9,10,'2017-07-05',2,'Nulla mollis molestie lorem. Quisque ut erat.','2017-07-06',1);
 INSERT INTO `orders` VALUES (10,6,'2018-04-22',2,NULL,'2018-04-23',2);
-
 
 CREATE TABLE `order_items` (
   `order_id` int(11) NOT NULL AUTO_INCREMENT,
